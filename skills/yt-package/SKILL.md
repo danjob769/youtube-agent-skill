@@ -1,10 +1,16 @@
 ---
 name: yt-package
 description: >-
-  Write and lint the title and thumbnail for a YouTube video as one pairing,
-  checking truncation, duplication and vagueness before publish. Use for
-  "title ideas", "what should I call this", "thumbnail text", "my CTR is
-  bad", packaging, or any request to rename or repackage an existing video.
+  Analyze and improve YouTube titles and thumbnail concepts for
+  Slow English Podcast, a channel for Arabic-speaking English learners
+  at A2-B1 level, focused on slow, natural listening and speaking
+  practice. Identify the main promise of the video, suggest 10 stronger
+  Arabic titles, pick the 3 strongest with reasons, and suggest 3
+  thumbnail concepts that complement the title instead of repeating it.
+  Keep the language emotional, clear, natural and honest, with no
+  exaggerated promises or misleading clickbait. Always end with one
+  final title and thumbnail recommendation. Use whenever the user asks
+  about a title, thumbnail,
 ---
 
 # yt-package
